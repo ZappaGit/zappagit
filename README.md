@@ -51,7 +51,7 @@ Puedes pasar · You may pass · 请进吧 · Entrez donc · Tritt ein · 通っ�
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=zappagit&theme=tokyo-night&hide_border=true&area=true&custom_title=Evoluci%C3%B3n%20de%20commits"
+    src="https://ghchart.rshah.org/f0db4f/zappagit"
     alt="Gráfico de actividad de commits"
   />
 </div>

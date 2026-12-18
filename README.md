@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>👋 Hola, soy Diego</h1>
+  <h1> Diego Izqu </h1>
   <h3>💻 Desarrollo · 🤖 IA Agéntica · 🛡️ Ciberseguridad · 👾 Art </h3>
 
   <p>

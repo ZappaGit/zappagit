@@ -14,9 +14,14 @@
 
 <hr style="border:0;height:1px;background:linear-gradient(90deg,#0e1b2e00,#f0db4f,#0e1b2e00);margin:16px 0;"/>
 
-### 🧠 
+### 🧠 Mis aptitudes
 
-Puedes pasar · You may pass · 请进吧 · Entrez donc · Tritt ein · 通っていい · अंदर आ जाओ  
+- 🐍 **Python** y **TypeScript/JavaScript** para backend, scripts y herramientas de línea de comandos
+- 🤖 **IA agéntica**: agentes, flujos con LLM y uso de Claude Code en el día a día
+- 🧪 **Testing y automatización** con Playwright
+- 🐧 **Linux, Bash y Docker** para administración y despliegues
+- ☁️ **Infraestructura como código** con Terraform
+- 🗂️ **Gestión del conocimiento** con Obsidian y documentación en Markdown
 
 <hr style="border:0;height:1px;background:linear-gradient(90deg,#0e1b2e00,#f0db4f,#0e1b2e00);margin:16px 0;"/>
 

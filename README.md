@@ -1,6 +1,9 @@
 <div align="center">
   <h1> Diego Izqu </h1>
   <h3>💻 Desarrollo · 🤖 IA Agéntica · 🛡️ Ciberseguridad · 👾 Art </h3>
+  <p>
+    Puedes pasar · You may pass · 请进吧 · Entrez donc · Tritt ein · 通っていい · अंदर आ जाओ
+  </p>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=zappagit&label=Visitas&color=f0db4f&style=flat-square" alt="Visitas al perfil"/>

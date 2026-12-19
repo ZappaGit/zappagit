@@ -2,7 +2,7 @@
   <h1> Diego Izqu </h1>
   <h3>💻 Desarrollo · 🤖 IA Agéntica · 🛡️ Ciberseguridad · 👾 Art </h3>
   <p>
-    Puedes pasar · You may pass · 请进吧 · Entrez donc · Tritt ein · 通っていい · अंदर आ जाओ
+    请进吧 · You may pass · अंदर आ जाओ · Puedes pasar · Entrez donc · تفضل بالدخول · ভিতরে আসুন · Pode passar · Проходите · اندر آئیں · Silakan masuk · Tritt ein
   </p>
 
   <p>

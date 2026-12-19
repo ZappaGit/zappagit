@@ -47,6 +47,8 @@ Puedes pasar · You may pass · 请进吧 · Entrez donc · Tritt ein · 通っ�
 | [catalogo_ia_agentica](https://github.com/zappagit/catalogo_ia_agentica) | Catálogo de modelos de IA: artículos, resúmenes y model cards |
 | [fromBookToAudio](https://github.com/zappagit/fromBookToAudio) | De fotos de un libro a audiolibro, 100% local y solo CPU |
 | [transcriptionsTool](https://github.com/zappagit/transcriptionsTool) | Herramienta de transcripción |
+| [b2a-mock](https://github.com/zappagit/b2a-mock) | CLI y mock de negocio para agentes de compra (B2A) |
+| [MadEnv](https://github.com/zappagit/MadEnv) | API de equipamientos y servicios cercanos a una dirección de Madrid |
 
 <hr style="border:0;height:1px;background:linear-gradient(90deg,#0e1b2e00,#f0db4f,#0e1b2e00);margin:16px 0;"/>
 
